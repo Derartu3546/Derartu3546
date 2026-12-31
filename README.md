@@ -1,202 +1,229 @@
 
 <div align="center">
 
-# DERARTU FERENJO
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:4169E1&height=190&section=header&text=DERARTU%20FERENJO&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20SOFTWARE%20ENGINEER&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Profile banner" />
 
-### FULL-STACK SOFTWARE ENGINEER
+### Building Digital Experiences. Engineering Reliable Solutions.
 
-**Engineering scalable applications. Building solutions that matter.**
+<img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=40&lines=Full-Stack+Software+Engineer;Backend+Engineering+Enthusiast;Turning+Ideas+Into+Software;Always+Learning.+Always+Building." alt="Typing animation" />
 
-[Portfolio](https://my-portfolio-mu-two-84.vercel.app/) &nbsp; • &nbsp; [GitHub](https://github.com/Derartu3546) &nbsp; • &nbsp; [LinkedIn](https://www.linkedin.com/in/derartu-ferenjo-00936b371/)
+<br/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=15&duration=3500&pause=1200&color=8B9BB4&center=true&vCenter=true&width=650&height=35&lines=Full-Stack+Engineering;Backend+Systems+%26+API+Development;Building+Practical+Software+Solutions" alt="Professional focus" />
+<a href="https://my-portfolio-mu-two-84.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4169E1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Derartu3546"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/derartu-ferenjo-00936b371/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 </div>
 
 ---
 
-## PROFILE
+## ✦ About Me
 
-I'm **Derartu Ferenjo**, a Full-Stack Software Engineer focused on designing and developing modern web applications and reliable backend systems.
+Hello! I'm **Derartu Ferenjo**, a Full-Stack Software Engineer passionate about designing and building scalable, reliable, and user-focused software applications.
 
-My work spans frontend engineering, backend architecture, API development, database design, and third-party service integration. I enjoy transforming complex requirements into practical, maintainable software solutions.
+I work across the software development lifecycle, from creating intuitive frontend experiences to engineering backend systems, designing APIs, and managing databases.
 
-I value clean architecture, thoughtful engineering decisions, and continuous improvement. Beyond web development, I'm interested in exploring Artificial Intelligence and Machine Learning.
+My primary focus is full-stack and backend development, while continuously exploring emerging technologies, particularly Artificial Intelligence and Machine Learning.
 
-**Core interests:** Full-Stack Engineering · Backend Systems · Software Architecture · Database Engineering · AI & Machine Learning
+- 💻 Building modern full-stack applications and backend systems.
+- ⚙️ Interested in scalable architecture, API engineering, and database optimization.
+- 🚀 Turning real-world problems into practical software solutions.
+- 🧠 Continuously expanding my engineering knowledge.
+- 🤝 Open to meaningful collaborations and engineering opportunities.
 
----
-
-## TECHNOLOGY & EXPERTISE
-
-**Programming Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-
-**Frontend Engineering**
-
-![React](https://img.shields.io/badge/React.js-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-161B22?style=flat-square&logo=shadcnui&logoColor=FFFFFF)
-
-**Backend Engineering**
-
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=FFFFFF)
-![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E)
-![Fastify](https://img.shields.io/badge/Fastify-161B22?style=flat-square&logo=fastify&logoColor=FFFFFF)
-
-**Databases & Data Management**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1)
-![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438)
-![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=FFFFFF)
-
-**DevOps & Engineering Tools**
-
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37)
-
-**Engineering Practices**
-
-- RESTful API design and development
-- Authentication and authorization
-- Relational and NoSQL database modeling
-- Backend service architecture
-- Full-stack application development
-- Third-party API and payment integration
-- Object-oriented programming and problem solving
+> *Great software is not just about writing code. It's about solving problems with thoughtful engineering.*
 
 ---
 
-## SELECTED PROJECTS
+## ⚡ Technology Stack
 
-A selection of software projects focused on practical problems, application architecture, and real-world use cases.
+### ◈ Programming Languages
 
-### 01 / MERKATOHUB
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff" />
+</p>
+
+### ◈ Frontend Engineering
+
+<p>
+<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=fff" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff" />
+<img src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=for-the-badge&logo=shadcnui&logoColor=fff" />
+</p>
+
+### ◈ Backend Engineering
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=fff" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=fff" />
+<img src="https://img.shields.io/badge/Fastify-202020?style=for-the-badge&logo=fastify&logoColor=fff" />
+</p>
+
+### ◈ Databases & Data Management
+
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=fff" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=fff" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=fff" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=fff" />
+</p>
+
+### ◈ DevOps & Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=fff" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=fff" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=fff" />
+</p>
+
+**Additional Engineering Knowledge**
+
+`RESTful APIs` · `Authentication & Authorization` · `Database Design` · `Backend Architecture` · `Object-Oriented Programming` · `Problem Solving`
+
+---
+
+## 🚀 Featured Projects
+
+*Engineering ideas into practical solutions.*
+
+### 🛒 01. MerkatoHub
+
 **Multi-Vendor E-Commerce Marketplace**
 
-An e-commerce marketplace designed for the Ethiopian market, bringing customers and independent sellers together through a centralized digital platform.
+A marketplace designed for the Ethiopian market, connecting customers and independent sellers through a centralized e-commerce platform.
 
-**Engineering highlights**
+**Highlights**
 - Multi-role authentication and authorization.
 - Seller onboarding and account management.
 - Product catalog and order management.
 - Chapa payment gateway integration.
 - PostgreSQL data management with Prisma.
 
+**Technologies**
+
 `React` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Chapa`
 
-[VIEW SOURCE CODE →](https://github.com/Derartu3546/REPLACE_WITH_MERKATOHUB_REPOSITORY)
+🔗 **Repository:** [View MerkatoHub Source Code](https://github.com/Derartu3546/REPLACE_WITH_MERKATOHUB_REPOSITORY)
 
 ---
 
-### 02 / DERASH
+### 🧾 02. Derash
+
 **Digital Bill Aggregation Platform**
 
 A bill aggregation solution designed to streamline billing operations and payment workflows by connecting customers, billers, agents, and administrators.
 
-**Engineering highlights**
+**Highlights**
 - Multi-role application architecture.
 - Backend business logic and billing workflows.
 - Agent and biller management.
 - Structured backend services.
 - Database-driven transaction management.
 
+**Technologies**
+
 `React` `TypeScript` `Fastify` `PostgreSQL` `Prisma` `Hexagonal Architecture`
 
-[VIEW SOURCE CODE →](https://github.com/Derartu3546/REPLACE_WITH_DERASH_REPOSITORY)
+🔗 **Repository:** [View Derash Source Code](https://github.com/Derartu3546/REPLACE_WITH_DERASH_REPOSITORY)
 
 ---
 
-### 03 / GRADEMASTER
+### 🎓 03. GradeMaster
+
 **OCR-Based Examination Grading Platform**
 
-An examination management and grading solution aimed at reducing manual grading effort through automated answer-sheet processing and Optical Character Recognition.
+An examination management and grading solution designed to reduce manual grading effort through automated answer-sheet processing and Optical Character Recognition.
 
-**Engineering highlights**
+**Highlights**
 - OCR-based answer-sheet text extraction.
 - Automated examination grading.
 - Student result management.
 - Examination ranking and leaderboard.
 - Planned English and Amharic OCR support.
 
+**Technologies**
+
 `MongoDB` `Express.js` `React.js` `Node.js` `OCR`
 
-[VIEW SOURCE CODE →](https://github.com/Derartu3546/REPLACE_WITH_GRADEMASTER_REPOSITORY)
+🔗 **Repository:** [View GradeMaster Source Code](https://github.com/Derartu3546/REPLACE_WITH_GRADEMASTER_REPOSITORY)
 
 ---
 
-### 04 / BIZFLOW POS
+### 📊 04. Bizflow POS
+
 **Point-of-Sale & Business Management System**
 
 A business-oriented point-of-sale application focused on digitalizing sales operations and supporting day-to-day business workflows.
 
-**Engineering highlights**
+**Highlights**
 - Sales and transaction workflows.
 - Product and inventory management.
 - Database-driven business operations.
 - Backend service development.
 - Containerized development environment.
 
+**Technologies**
+
 `Node.js` `PostgreSQL` `Prisma` `Docker` `Redis`
 
-[VIEW SOURCE CODE →](https://github.com/Derartu3546/REPLACE_WITH_BIZFLOW_REPOSITORY)
+🔗 **Repository:** [View Bizflow POS Source Code](https://github.com/Derartu3546/REPLACE_WITH_BIZFLOW_REPOSITORY)
 
 ---
 
-## PROFESSIONAL EXPERIENCE & DEVELOPMENT
+## 🏆 Experience & Professional Development
 
-**INSA — Software Engineering Intern**
-
-*Derash Bill Aggregator Project*
+### INSA | Software Engineering Intern
+**Project: Derash Bill Aggregator**
 
 Contributed to backend engineering for a bill aggregation platform, working with Fastify, TypeScript, PostgreSQL, Prisma, and Hexagonal Architecture within a collaborative development team.
 
-**Future Intern — Full-Stack Development**
+### Future Intern | Full-Stack Development
 
 Completed a full-stack development internship and received an internship certificate and Letter of Recommendation.
 
-**TechRise Bootcamp '26 — ATC Africa**
+### TechRise Bootcamp '26 | ATC Africa
 
 Selected from more than 2,000 applicants for the TechRise Bootcamp, Backend Development track.
 
 ---
 
-## CURRENT DIRECTION
+## 🔭 Beyond the Code
 
-Continuously expanding my engineering capabilities through practical development and exploration of:
+Currently expanding my engineering knowledge in:
 
 - Advanced backend engineering and NestJS.
-- Scalable system design and architecture.
+- Scalable system design and software architecture.
 - Database optimization and data management.
-- Containerization and development infrastructure.
+- Docker and modern development infrastructure.
 - Artificial Intelligence and Machine Learning.
 
 ---
 
-## CONNECT
+## 🤝 Let's Build Something Meaningful
 
-I'm interested in meaningful engineering collaborations, challenging software projects, and opportunities to contribute to impactful technology.
+I'm always interested in connecting with developers, engineers, and people building impactful technology.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://my-portfolio-mu-two-84.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Derartu3546)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/derartu-ferenjo-00936b371/)
+<a href="https://my-portfolio-mu-two-84.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-4169E1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
-<br/>
+<a href="https://github.com/Derartu3546"><img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-*Build with purpose. Engineer with intention. Keep evolving.*
+<a href="https://www.linkedin.com/in/derartu-ferenjo-00936b371/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<br/><br/>
+
+### ✨ Learn. Build. Innovate. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4169E1,50:243B55,100:101827&height=110&section=footer" width="100%" alt="Footer banner" />
 
 </div>
