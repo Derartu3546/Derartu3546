@@ -1,101 +1,210 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineering+Student;Full-Stack+(MERN)+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB&center=true&width=650&height=50">
-</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Derartu3546&color=blue" />
-</p>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Full-Stack+Software+Engineer;Backend+Engineering+Enthusiast;Building+Real-World+Software+Solutions;Always+Learning+%26+Building](https://readme-typing-svg.herokuapp.com/?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&height=55\&lines=Full-Stack+Software+Engineer;Backend+Engineering+Enthusiast;Building+Real-World+Software+Solutions;Always+Learning+%26+Building)" alt="Typing SVG" /> \</p>
+
+\<p align="center">   \<a href="[https://github.com/Derartu3546](https://github.com/Derartu3546)">     \<img src="[https://komarev.com/ghpvc/?username=Derartu3546&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Derartu3546\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />   \</a>   \<img src="[https://img.shields.io/github/followers/Derartu3546?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/Derartu3546?label=Followers\&style=flat\&color=blue)" alt="GitHub followers" /> \</p>
 
 ---
 
-## 👋 Hi, I'm Derartu
+## 👋 About Me
 
-👨‍🎓 **Software Engineering Student**  
-💻 **Full-Stack (MERN) Developer** focused on building scalable, real-world web applications with clean UI and solid backend architecture.
+Hi, I'm **Derartu Ferenjo**, a Full-Stack Software Engineer passionate about designing and building scalable, reliable, and user-focused software applications.
 
-- 🔭 Working with **React, Next.js, Node.js & Express.js ,TypeScript**
-- 🌱 Continuously improving backend logic, API design & database modeling
-- ⚡ Passionate about problem-solving and project-based learning
+I enjoy working across the entire software development lifecycle, from crafting intuitive frontend experiences to designing backend architectures, developing RESTful APIs, and managing databases.
+
+My primary focus is full-stack web development, with a growing interest in Artificial Intelligence and Machine Learning.
+
+- 💻 Building full-stack applications and backend systems.
+- ⚙️ Interested in scalable backend architecture, API design, and database optimization.
+- 🚀 Exploring modern technologies and solving real-world problems through software.
+- 🤖 Interested in expanding my engineering knowledge into AI and Machine Learning.
+- 🤝 Open to collaboration, internships, and software engineering opportunities.
+
+**My philosophy:** Learn continuously, build consistently, and solve problems that matter.
+
+---
+
+## 🛠️ Technical Skills
+
+### Languages & Core Technologies
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=js,ts,python&theme=dark](https://skillicons.dev/icons?i=js,ts,python\&theme=dark)" /> \</p>
+
+### Frontend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,shadcnui&theme=dark](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,shadcnui\&theme=dark)" /> \</p>
+
+### Backend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,fastify&theme=dark](https://skillicons.dev/icons?i=nodejs,express,nestjs,fastify\&theme=dark)" /> \</p>
+
+### Databases & Caching
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,prisma&theme=dark](https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,prisma\&theme=dark)" /> \</p>
+
+### DevOps & Development Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=docker,git,github,vscode,postman\&theme=dark)" />
+\</p>
+
+### Other Technical Areas
+
+- RESTful API Development
+- Authentication & Authorization
+- Database Design and Modeling
+- Full-Stack Application Development
+- Backend Architecture
+- Object-Oriented Programming
+- Problem Solving and Data Structures
 
 ---
 
-## 🛠️ My Tech Stack
+## 💼 Experience & Professional Development
 
-### 💻 Languages & Frameworks
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,tailwind&perline=4&theme=light" />
-</p>
+### INSA — Software Engineering Internship
 
-### 🗄️ Databases
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&perline=3&theme=light" />
-</p>
+**Project: Derash Bill Aggregator**
 
-### ⚙️ Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=4&theme=light" />
-</p>
+- Worked on backend development for a bill aggregation platform.
+- Contributed to backend services and business logic.
+- Worked with Fastify, PostgreSQL, Prisma, and software architecture principles.
+- Collaborated within a development team to build an integrated software solution.
+
+### Future Intern — Full-Stack Development
+
+- Participated in a full-stack development internship.
+- Gained practical experience in building web applications.
+- Received an internship certificate and Letter of Recommendation.
+
+### TechRise Bootcamp '26 — Backend Development
+
+- Selected for the TechRise Bootcamp organized by ATC Africa.
+- Chosen from more than 2,000 applicants.
+- Focused on the Backend Development track.
+
+### iCog Labs — AI/ML Opportunity
+
+- Passed the first-stage assessment.
+- Invited to the in-person interview stage.
+- Exploring opportunities in Artificial Intelligence, Machine Learning, and related engineering fields.
 
 ---
+
 ## 🚀 Featured Projects
 
-### 📦 Storage Management Platform
-🔗 https://github.com/Derartu3546/Storage-Management-Platform  
-📌 A storage management and file-sharing platform that allows users to upload, organize, and securely share files.  
-🛠️ **Tech:** Next.js 15, Appwrite Node SDK, Tailwind CSS, TypeScript
+### 1. MerkatoHub — Multi-Vendor E-Commerce Marketplace
+
+A multi-vendor marketplace designed for the Ethiopian market, connecting customers with sellers through a centralized e-commerce platform.
+
+**Key features:**
+
+- Customer and seller authentication.
+- Seller onboarding and management.
+- Product and order management.
+- Payment integration with Chapa.
+- Role-based access control.
+- PostgreSQL database management.
+
+**Tech Stack:** React, TypeScript, Node.js, Express.js, Prisma, PostgreSQL, Chapa.
+
+\<!-- Add your MerkatoHub repository URL here -->
 
 ---
 
-### 🎥 Screen Recording & Video Sharing App
-🔗 https://github.com/Derartu3546/Screen-Recording-Video-Sharing-App  
-📌 A modern platform for recording screens, uploading videos, and sharing them instantly via secure links.  
-🛠️ **Tech:** Next.js, TypeScript, Tailwind CSS
+### 2. Derash — Bill Aggregation Platform
+
+A bill aggregation platform designed to simplify bill management and payment workflows by connecting customers, billers, agents, and administrators.
+
+**Key features:**
+
+- Multiple user roles and access management.
+- Bill management and payment workflows.
+- Agent and biller management.
+- Backend business logic and service architecture.
+- Database-driven operations.
+
+**Tech Stack:** React, Fastify, PostgreSQL, Prisma, TypeScript, Hexagonal Architecture.
+
+\<!-- Add your Derash repository URL here -->
 
 ---
 
- ### Travel Agency Dashboard
-🔗 https://github.com/Derartu3546/Travel_Agency_Dashboard 
+### 3. GradeMaster — OCR-Based Examination Grading Platform
 
-📌A modern travel agency platform with an admin dashboard and public site. Generate AI-powered trip itineraries based on country, travel style, interests, group type, and budget
+An examination grading platform designed to automate the evaluation of student answer sheets using Optical Character Recognition (OCR).
 
-🛠️ **Tech:**  Syncfusion, React Router v7 (framework mode), Appwrite, Tailwind CSS, Vite, React 19
+**Key features:**
 
----
+- Automated answer-sheet processing.
+- OCR-based text extraction.
+- Examination grading and score calculation.
+- Student result management.
+- Ranking and leaderboard functionality.
+- Planned support for English and Amharic OCR.
 
-**📊 Subscription Tracker API**
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, OCR technologies.
 
-🔗 https://github.com/Derartu3546/Subscription-tracker-api  
-📌 A production-ready subscription management API handling real users, payments, and business logic.  
-🛠️ **Tech:** Node.js, Express.js, MongoDB
-
-### 🛒 E-Commerce Website
-🔗 https://github.com/Derartu3546/E-commerce_Website  
-📌 Full-stack e-commerce platform with product listings, shopping cart, and user authentication.  
-🛠️ **Tech:** React.js, Node.js, Express.js, MongoDB
+\<!-- Add your GradeMaster repository URL here -->
 
 ---
 
+### 4. Bizflow POS — Point-of-Sale Management System
 
-## 📊 GitHub Stats
+A point-of-sale system focused on supporting business operations through digital sales and transaction management.
 
-<p align="center">
-  <!-- Total Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Derartu3546&show_icons=true&theme=tokyonight&cache_seconds=1800" width="600" />
-</p>
+**Project focus:**
 
-<p align="center">
-  <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Derartu3546&layout=compact&theme=tokyonight&cache_seconds=1800" width="600" />
-</p>
+- Sales and transaction workflows.
+- Product and inventory management.
+- Database-driven business operations.
+- Backend services and application architecture.
 
+**Tech Stack:** PostgreSQL, Prisma, Docker, Redis, Node.js.
 
+\<!-- Add your Bizflow POS repository URL here -->
 
+---
 
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Derartu3546&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Derartu3546\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Derartu3546&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Derartu3546\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Derartu3546&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Derartu3546\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced backend development with Node.js and NestJS.
+- Scalable system architecture and database optimization.
+- Docker and modern development workflows.
+- Artificial Intelligence and Machine Learning.
+- Building production-oriented software applications.
+
+---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  💬 Ask me about <strong>React, Next.js, Node.js, Express & Databases</strong> <br>
-  🚀 Open to collaboration on <strong>full-stack web applications</strong> <br>
-  ⭐ Explore and star my repositories
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Derartu3546](https://github.com/Derartu3546)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://my-portfolio-mu-two-84.vercel.app/](https://my-portfolio-mu-two-84.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<!-- Add your LinkedIn URL here -->
+\</p>
+
+\<p align="center">
+&#x20; 💬 Open to discussing software engineering, backend development, and innovative projects.
+\</p>
+
+\<p align="center">
+&#x20; \<b>Thanks for visiting my profile! Let's build something meaningful. 🚀\</b>
+\</p>
