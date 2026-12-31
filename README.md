@@ -114,7 +114,7 @@ My primary focus is full-stack and backend development, with a growing interest 
 <i>Real-world problems. Practical engineering. Meaningful solutions.</i>
 </p>
 
-### <img src="https://img.shields.io/badge/01-MARKETPLACE-2563EB?style=flat-square"/> MerkatoHub
+###  MerkatoHub
 
 **Ethiopian Multi-Vendor E-Commerce Marketplace**
 
@@ -144,7 +144,7 @@ An online marketplace where multiple independent sellers operate on one platform
 
 ---
 
-### <img src="https://img.shields.io/badge/02-AUTOMATION-7C3AED?style=flat-square"/> GradeMaster
+###  GradeMaster
 
 **OCR-Based Examination Grading System**
 
@@ -173,7 +173,7 @@ A web application that automates multiple-choice examination grading using photo
 
 ---
 
-### <img src="https://img.shields.io/badge/03-BACKEND-0891B2?style=flat-square"/> Derash
+###  Derash
 
 **Digital Bill Aggregation Platform — Backend Engineering**
 
@@ -203,7 +203,7 @@ A backend system designed to support bill aggregation and financial workflows by
 
 ---
 
-### <img src="https://img.shields.io/badge/04-BUSINESS-16A34A?style=flat-square"/> Bizflow POS
+###  Bizflow POS
 
 **Point-of-Sale & Business Management System**
 
@@ -259,7 +259,7 @@ Completed a full-stack development internship and received an internship certifi
 
 **TechRise Bootcamp '26 | ATC Africa**
 
-Selected from more than 2,000 applicants for the TechRise Bootcamp, Backend Development track.
+Selected from more than 2,000 applicants for the TechRise Bootcamp, Backend Development track and completed the course
 
 </td>
 </tr>
