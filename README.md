@@ -207,23 +207,23 @@ A backend system designed to support bill aggregation and financial workflows by
 
 **Point-of-Sale & Business Management System**
 
-A business-oriented point-of-sale application focused on digitalizing sales operations and supporting day-to-day business workflows.
+BizFlow POS is a browser-based point-of-sale and inventory application for small businesses. It combines checkout, product and stock management, purchasing, customer and supplier records, expenses, and operational summaries in a multi-business application.
 
 **Project Focus**
 
-- Sales and transaction workflows.
+- Sales and checkout.
 - Product and inventory management.
-- Database-driven business operations.
-- Backend service development.
-- Containerized development environment.
+- Purchases and suppliers.
+- Business activity and daily summaries.
+- Staff access and permissions.
 
 **Technology Stack**
 
-`Node.js` `PostgreSQL` `Prisma` `Docker` `Redis`
+`React 19` `TypeScript` `Node.js` 'Express 5' `PostgreSQL` `Prisma`  
 
 <div align="center">
 
-<a href="https://github.com/Derartu3546/REPLACE_WITH_BIZFLOW_REPOSITORY">
+<a href="https://github.com/Derartu3546/BizFlow-Business-Management-System">
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-16A34A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
